@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Library Manager
 
 Un semplice programma Java per la gestione di una biblioteca personale. Permette di aggiungere, rimuovere, cercare e visualizzare libri in una collezione.
@@ -31,6 +30,3 @@ Un semplice programma Java per la gestione di una biblioteca personale. Permette
 - Java 8 o superiore.
 - Libreria Lombok (per le annotazioni `@Getter`, `@Setter`, ecc.).
 
-=======
-# Library-Manager
->>>>>>> 0204e348c02c4692388913b383791f8aae7c317f
