@@ -1,0 +1,20 @@
+# === VS Code ===
+.vscode/
+
+# === Java compiled outputs ===
+bin/
+out/
+
+# === Librerie ===
+lib/
+*.jar
+
+# === File temporanei, di log, sistema ===
+*.log
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
+
+# === Backup di file editor vari ===
+*~
